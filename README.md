@@ -331,3 +331,5 @@ accessToken 过期后，如果 Secret 里有 refreshToken 或整份未加密登�
 - 余额账本 `docs/wallet-daily.json` 不入库。
 - 别人也能看到仓库时，不要把 `WORKBUDDY_SHOW_BALANCE` 设为 `1`。增长额仍会出现在日志里。
 - 如果另一份仓库里已经跑过签到，旧的 Actions 日志和 Git 历史里可能有余额数字，早期日志还可能有 token 片段。复制代码时只带上现在这棵文件树。
+
+<!-- keepalive 2027-01 -->
